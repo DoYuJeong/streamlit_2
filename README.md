@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
 </p>
 
+<p align="center">
+  <a href="https://1107test.streamlit.app/"><b>대시보드 바로가기 ↗</b></a>
+</p>
+
 ---
 
 ## 1. 프로젝트 소개
